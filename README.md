@@ -40,8 +40,22 @@ Salida esperada:
 ```
 3
 ```
+## Ingresar la entrada manualmente Altura del árbol -Height of a Binary Tree
 
+También puede ejecutar el programa y escribir la entrada a mano:
 
+```powershell
+python tree_height_of_a_binary_tree.py
+```
+
+El programa **no muestra ningún mensaje**: se queda esperando la entrada.
+Escriba la cantidad de nodos, en este caso 7, presione Enter, luego escriba los valores separados por espacios, en este caso 3 5 2 1 4 6 7, y presione Enter otra vez.
+
+Salida esperada: la altura del árbol, es decir, el número de aristas del camino más largo desde la raíz hasta una hoja (3 → 5 → 6 → 7)
+
+```
+3
+```
 ### Recorrido inorden - Inorder Traversal
 
 ```bash
@@ -53,7 +67,7 @@ Salida esperada:
 ```
 1 2 3 4 5 6
 ```
-### Ingresar la entrada manualmente
+### Ingresar la entrada manualmente Recorrido inorden - Inorder Traversal
 
 También puede ejecutar el programa y escribir la entrada a mano:
 
