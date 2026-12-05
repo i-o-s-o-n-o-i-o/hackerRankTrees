@@ -41,6 +41,7 @@ Salida esperada:
 3
 ```
 
+
 ### Recorrido inorden - Inorder Traversal
 
 ```bash
@@ -52,6 +53,27 @@ Salida esperada:
 ```
 1 2 3 4 5 6
 ```
+### Ingresar la entrada manualmente
+
+También puede ejecutar el programa y escribir la entrada a mano:
+
+```powershell
+python tree_inorder_trasversal.py
+```
+
+El programa **no muestra ningún mensaje**: se queda esperando la entrada.
+Escriba la cantidad de nodos, en este caso 6, presione Enter, luego escriba los valores en desorden y separados por espacios, en este caso 1 2 5 3 6 4, y presione Enter otra vez
+
+Salida esperada: los valores ordenados
+
+```
+1 2 3 4 5 6
+```
+
+> **Nota:** No use el botón ▶ (Run) de VS Code mientras el programa está
+> esperando la entrada. Si la terminal se queda "pegada", presione `Ctrl + C`
+> y vuelva a ejecutar.
+
 
 ## Análisis de complejidad (resumen)
 
