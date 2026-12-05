@@ -1,7 +1,7 @@
 # Ejercicios HackerRank – Árboles (Python 3)
 Estiduantes: 
-Maria Jose Agudo Angulo
-Geraldin Guerrero 
+- Maria Jose Agudo Angulo
+- Geraldin Guerrero 
 
 Solución de dos ejercicios del dominio **Data Structures → Trees** de HackerRank:
 
